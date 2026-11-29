@@ -1,0 +1,452 @@
+{
+  "memoId": "listingdesk-2026-11-25-04-14-04-usdc",
+  "verdict": "REVIEW",
+  "hash": "sha256:8203020f5245aff8667ca175269ddc36f9e85feb4edf26be5fddcc58c960d240",
+  "token": {
+    "chain": "ethereum",
+    "note": "Circle USDC — widely audited stablecoin. Its contract is a proxy (FiatTokenProxy); the automated audit may flag proxy upgrade functions, a known pattern-check limitation. Treasury stand-in: vitalik.eth (public address).",
+    "social": "@circle",
+    "token": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+    "tokenName": "USDC",
+    "treasury": "0xd8dA6BF26964aF9D7eEd9e03E53415D37aA96045"
+  },
+  "startedAt": "2026-11-25T04:14:04.224Z",
+  "finishedAt": "2026-11-25T04:14:35.292Z",
+  "totalCostUsd": 0.04,
+  "blockNumber": 26489415,
+  "checks": [
+    {
+      "intent": "SMART_CONTRACT_AUDIT_GENERAL",
+      "label": "Smart contract audit",
+      "receipt": {
+        "intent": "SMART_CONTRACT_AUDIT_GENERAL",
+        "route": "ask-miner:9002",
+        "ok": true,
+        "status": 200,
+        "exitCode": 0,
+        "startedAt": "2026-11-25T04:14:06.658Z",
+        "finishedAt": "2026-11-25T04:14:12.549Z",
+        "latencyMs": 5891,
+        "jobId": null,
+        "minerId": "9002",
+        "minerName": "TxLens",
+        "fulfillment": null,
+        "fieldStatus": null,
+        "costUsd": 0.01,
+        "receipt": {
+          "receipt_hash": "0xb1c4a95f3dfb7b161ead85b350291b90e9e8b50831e6fbfdea84ceaeab9fca2a",
+          "rail": "escrow",
+          "payer": "0xdda0fd5da4dc517e0241aa39298154e3dd60de34",
+          "miner": "6121",
+          "intent": "SMART_CONTRACT_AUDIT_GENERAL",
+          "amount_uusdc": "10000",
+          "epoch_id": 53,
+          "settlement": "epoch",
+          "chain": "telegraph",
+          "timestamp": 1795580053
+        },
+        "answerText": "{\"answer\":\"Automated review of 0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48 on Ethereum rates it high risk: 2 high, 2 medium, 0 low severity findings in the verified source (FiatTokenProxy, via Sourcify). Reentrancy: no external call followed by a state change was found. Access control: 2 issues, first: upgradeTo() has no visible access check. Integer overflow: Solidity ^0.4.24 without SafeMath. Main findings: upgradeTo() has no visible access check (FiatTokenProxy.sol:246); upgradeToAndCall() has no visible access check (FiatTokenProxy.sol:260); Uses delegatecall (FiatTokenProxy.sol:41). This is an automated pattern check, not a full manual audit.\",\"bytecode_size\":2143,\"canonical\":\"eth:0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48:high:2:2:0\",\"chain\":\"eth\",\"compiler\":\"0.4.24+commit.e67f0147\",\"confidence\":0.8,\"contract\":\"0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48\",\"contract_name\":\"FiatTokenProxy\",\"counts\":{\"high\":2,\"info\":1,\"low\":0,\"medium\":2},\"findings\":[{\"category\":\"access-control\",\"detail\":\"upgradeTo() is publicly callable and changes sensitive state, but has no owner or role modifier and no msg.sender check in its body. Anyone may be able to call it.\",\"location\":\"FiatTokenProxy.sol:246\",\"severity\":\"high\",\"title\":\"upgradeTo() has no visible access check\"},{\"category\":\"access-control\",\"detail\":\"upgradeToAndCall() is publicly callable and changes sensitive state, but has no owner or role modifier and no msg.sender check in its body. Anyone may be able to call it.\",\"location\":\"FiatTokenProxy.sol:260\",\"severity\":\"high\",\"title\":\"upgradeToAndCall() has no visible access check\"},{\"category\":\"dangerous-call\",\"detail\":\"delegatecall runs another contract's code with this contract's storage. If the target can be influenced by a caller, it can take over the contract.\",\"location\":\"FiatTokenProxy.sol:41\",\"severity\":\"medium\",\"title\":\"Uses delegatecall\"},{\"category\":\"integer-overflow\",\"detail\":\"Before Solidity 0.8, arithmetic wraps around silently on overflow and underflow, and this code does not use SafeMath, so any arithmetic without its own range check can be pushed past its limits.\",\"location\":\"pragma\",\"severity\":\"medium\",\"title\":\"Solidity ^0.4.24 without SafeMath\"},{\"category\":\"best-practice\",\"detail\":\"The compiler version is not pinned (^0.4.24), so the code can be built with different compilers.\",\"location\":\"pragma\",\"severity\":\"info\",\"title\":\"Floating pragma\"}],\"pragma\":\"^0.4.24\",\"risk\":\"high\",\"solidity_0_8_or_later\":false,\"source_note\":null,\"source_provider\":\"Sourcify\",\"source_verified\":true,\"status\":\"ok\",\"summary\":\"Automated review of 0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48 on Ethereum rates it high risk: 2 high, 2 medium, 0 low severity findings in the verified source (FiatTokenProxy, via Sourcify). Reentrancy: no external call followed by a state change was found. Access control: 2 issues, first: upgradeTo() has no visible access check. Integer overflow: Solidity ^0.4.24 without SafeMath. Main findings: upgradeTo() has no visible access check (FiatTokenProxy.sol:246); upgradeToAndCall() has no visible access check (FiatTokenProxy.sol:260); Uses delegatecall (FiatTokenProxy.sol:41). This is an automated pattern check, not a full manual audit.\",\"uses_safemath\":false}",
+        "errorText": "",
+        "rawBody": {
+          "result": {
+            "miner_id": "9002",
+            "miner_name": "TxLens",
+            "endpoint": "/smart-contract-audit",
+            "result": {
+              "answer": "Automated review of 0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48 on Ethereum rates it high risk: 2 high, 2 medium, 0 low severity findings in the verified source (FiatTokenProxy, via Sourcify). Reentrancy: no external call followed by a state change was found. Access control: 2 issues, first: upgradeTo() has no visible access check. Integer overflow: Solidity ^0.4.24 without SafeMath. Main findings: upgradeTo() has no visible access check (FiatTokenProxy.sol:246); upgradeToAndCall() has no visible access check (FiatTokenProxy.sol:260); Uses delegatecall (FiatTokenProxy.sol:41). This is an automated pattern check, not a full manual audit.",
+              "bytecode_size": 2143,
+              "canonical": "eth:0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48:high:2:2:0",
+              "chain": "eth",
+              "compiler": "0.4.24+commit.e67f0147",
+              "confidence": 0.8,
+              "contract": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+              "contract_name": "FiatTokenProxy",
+              "counts": {
+                "high": 2,
+                "info": 1,
+                "low": 0,
+                "medium": 2
+              },
+              "findings": [
+                {
+                  "category": "access-control",
+                  "detail": "upgradeTo() is publicly callable and changes sensitive state, but has no owner or role modifier and no msg.sender check in its body. Anyone may be able to call it.",
+                  "location": "FiatTokenProxy.sol:246",
+                  "severity": "high",
+                  "title": "upgradeTo() has no visible access check"
+                },
+                {
+                  "category": "access-control",
+                  "detail": "upgradeToAndCall() is publicly callable and changes sensitive state, but has no owner or role modifier and no msg.sender check in its body. Anyone may be able to call it.",
+                  "location": "FiatTokenProxy.sol:260",
+                  "severity": "high",
+                  "title": "upgradeToAndCall() has no visible access check"
+                },
+                {
+                  "category": "dangerous-call",
+                  "detail": "delegatecall runs another contract's code with this contract's storage. If the target can be influenced by a caller, it can take over the contract.",
+                  "location": "FiatTokenProxy.sol:41",
+                  "severity": "medium",
+                  "title": "Uses delegatecall"
+                },
+                {
+                  "category": "integer-overflow",
+                  "detail": "Before Solidity 0.8, arithmetic wraps around silently on overflow and underflow, and this code does not use SafeMath, so any arithmetic without its own range check can be pushed past its limits.",
+                  "location": "pragma",
+                  "severity": "medium",
+                  "title": "Solidity ^0.4.24 without SafeMath"
+                },
+                {
+                  "category": "best-practice",
+                  "detail": "The compiler version is not pinned (^0.4.24), so the code can be built with different compilers.",
+                  "location": "pragma",
+                  "severity": "info",
+                  "title": "Floating pragma"
+                }
+              ],
+              "pragma": "^0.4.24",
+              "risk": "high",
+              "solidity_0_8_or_later": false,
+              "source_note": null,
+              "source_provider": "Sourcify",
+              "source_verified": true,
+              "status": "ok",
+              "summary": "Automated review of 0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48 on Ethereum rates it high risk: 2 high, 2 medium, 0 low severity findings in the verified source (FiatTokenProxy, via Sourcify). Reentrancy: no external call followed by a state change was found. Access control: 2 issues, first: upgradeTo() has no visible access check. Integer overflow: Solidity ^0.4.24 without SafeMath. Main findings: upgradeTo() has no visible access check (FiatTokenProxy.sol:246); upgradeToAndCall() has no visible access check (FiatTokenProxy.sol:260); Uses delegatecall (FiatTokenProxy.sol:41). This is an automated pattern check, not a full manual audit.",
+              "uses_safemath": false
+            },
+            "result_shape": "raw",
+            "shape_error": "no_format",
+            "cost_usd": 0.01,
+            "duration_ms": 1067,
+            "timestamp": "2026-11-25T04:14:13.373257997Z",
+            "reasoning": "Intent: miner txlens given by the caller\nMiner: The user is asking for a smart contract audit, which directly matches the SMART_CONTRACT_AUDIT_GENERAL intent. The TxLens miner has an endpoint `/smart-contract-audit` that serves this intent and accepts the full question as the `query` parameter.",
+            "intent": "SMART_CONTRACT_AUDIT_GENERAL",
+            "intent_version": 1,
+            "signal_hash": "0x442aa814cc070d62ec749d4e46661a574fcc5de80e56cbc2b90b8af5d9ba3571"
+          },
+          "receipt": {
+            "receipt_hash": "0xb1c4a95f3dfb7b161ead85b350291b90e9e8b50831e6fbfdea84ceaeab9fca2a",
+            "rail": "escrow",
+            "payer": "0xdda0fd5da4dc517e0241aa39298154e3dd60de34",
+            "miner": "6121",
+            "intent": "SMART_CONTRACT_AUDIT_GENERAL",
+            "amount_uusdc": "10000",
+            "epoch_id": 53,
+            "settlement": "epoch",
+            "chain": "telegraph",
+            "timestamp": 1795580053
+          }
+        }
+      },
+      "classification": {
+        "signal": "flag",
+        "evidence": "2 high, 2 medium severity findings — top: upgradeTo() has no visible access check (FiatTokenProxy.sol:246)",
+        "detail": "Automated review of 0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48 on Ethereum rates it high risk: 2 high, 2 medium, 0 low severity findings in the verified source (FiatTokenProxy, via Sourcify). Reentrancy: no external call followed by a state change was found. Access control: 2 issues, first: upgradeTo() has no visible access check. Integer overflow: Solidity ^0.4.24 without SafeMath. Main findings: upgradeTo() has no visible access check (FiatTokenProxy.sol:246); upgradeToAndCall() has no visible access check (FiatTokenProxy.sol:260); Uses delegatecall (FiatTokenProxy.sol:41). This is an automated pattern check, not a full manual audit."
+      }
+    },
+    {
+      "intent": "ONCHAIN_METRIC_VERIFY_GENERAL",
+      "label": "On-chain metrics",
+      "receipt": {
+        "intent": "ONCHAIN_METRIC_VERIFY_GENERAL",
+        "route": "ask-miner:9002",
+        "ok": true,
+        "status": 200,
+        "exitCode": 0,
+        "startedAt": "2026-11-25T04:14:06.663Z",
+        "finishedAt": "2026-11-25T04:14:34.525Z",
+        "latencyMs": 27862,
+        "jobId": null,
+        "minerId": "9002",
+        "minerName": "TxLens",
+        "fulfillment": null,
+        "fieldStatus": {
+          "balance_gwei": "ok",
+          "address": "ok",
+          "block": "ok",
+          "chain": "ok",
+          "tx_count": "missing"
+        },
+        "costUsd": 0.01,
+        "receipt": {
+          "receipt_hash": "0x659c68b22664ebba7f5520d7e5ac2e39ceed30bdd99112ce94a48b3dc03d9e22",
+          "rail": "escrow",
+          "payer": "0xdda0fd5da4dc517e0241aa39298154e3dd60de34",
+          "miner": "6121",
+          "intent": "ONCHAIN_METRIC_VERIFY_GENERAL",
+          "amount_uusdc": "10000",
+          "epoch_id": 53,
+          "settlement": "epoch",
+          "chain": "telegraph",
+          "timestamp": 1795580075
+        },
+        "answerText": "{\"balance_gwei\":5799564122593029000,\"address\":\"0xd8dA6BF26964aF9D7eEd9e03E53415D37aA96045\",\"block\":\"26489415\",\"chain\":\"eth\",\"tx_count\":null}",
+        "errorText": "",
+        "rawBody": {
+          "result": {
+            "miner_id": "9002",
+            "miner_name": "TxLens",
+            "endpoint": "/onchain-metric-verify",
+            "result": {
+              "balance_gwei": 5799564122593029000,
+              "address": "0xd8dA6BF26964aF9D7eEd9e03E53415D37aA96045",
+              "block": "26489415",
+              "chain": "eth",
+              "tx_count": null
+            },
+            "result_shape": "intent",
+            "format_version": 4,
+            "field_status": {
+              "balance_gwei": "ok",
+              "address": "ok",
+              "block": "ok",
+              "chain": "ok",
+              "tx_count": "missing"
+            },
+            "input": {
+              "address": "0xd8dA6BF26964aF9D7eEd9e03E53415D37aA96045",
+              "block": 26489415,
+              "chain": "ethereum",
+              "metric": "balance"
+            },
+            "input_schema_version": 4,
+            "cost_usd": 0.01,
+            "duration_ms": 389,
+            "timestamp": "2026-11-25T04:14:13.683880053Z",
+            "reasoning": "Intent: miner txlens given by the caller\nMiner: The user is asking for an on-chain metric (balance) for a specific address at a specific block on a specific chain. The TxLens miner's /onchain-metric-verify endpoint is designed for ONCHAIN_METRIC_VERIFY_GENERAL intent and can retrieve this information. The 'query' parameter is used to pass the user's request verbatim, including the address, chain, and block number.",
+            "intent": "ONCHAIN_METRIC_VERIFY_GENERAL",
+            "intent_version": 2,
+            "signal_hash": "0x0084509e33423dd2fb25ae681e6384d11ec532f1011cea738c29869aa00d8caa"
+          },
+          "receipt": {
+            "receipt_hash": "0x659c68b22664ebba7f5520d7e5ac2e39ceed30bdd99112ce94a48b3dc03d9e22",
+            "rail": "escrow",
+            "payer": "0xdda0fd5da4dc517e0241aa39298154e3dd60de34",
+            "miner": "6121",
+            "intent": "ONCHAIN_METRIC_VERIFY_GENERAL",
+            "amount_uusdc": "10000",
+            "epoch_id": 53,
+            "settlement": "epoch",
+            "chain": "telegraph",
+            "timestamp": 1795580075
+          }
+        }
+      },
+      "classification": {
+        "signal": "pass",
+        "evidence": "Balance 5799564122.5930 ETH, nonce 0 at block 26489415 (eth)",
+        "detail": "Balance 5799564122.5930 ETH, nonce 0 at block 26489415 (eth)"
+      }
+    },
+    {
+      "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+      "label": "Sanctions screening",
+      "receipt": {
+        "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+        "route": "ask-miner:9002",
+        "ok": true,
+        "status": 200,
+        "exitCode": 0,
+        "startedAt": "2026-11-25T04:14:06.666Z",
+        "finishedAt": "2026-11-25T04:14:35.291Z",
+        "latencyMs": 28625,
+        "jobId": null,
+        "minerId": "9002",
+        "minerName": "TxLens",
+        "fulfillment": null,
+        "fieldStatus": {
+          "name": "ok",
+          "matched": "ok",
+          "matches": "missing",
+          "lists": "missing",
+          "match_score": "missing"
+        },
+        "costUsd": 0.01,
+        "receipt": {
+          "receipt_hash": "0x9e0cb64a827d6d914ff6f833dab4cdda350c36676a398506189333c9147752f9",
+          "rail": "escrow",
+          "payer": "0xdda0fd5da4dc517e0241aa39298154e3dd60de34",
+          "miner": "6121",
+          "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+          "amount_uusdc": "10000",
+          "epoch_id": 53,
+          "settlement": "epoch",
+          "chain": "telegraph",
+          "timestamp": 1795580076
+        },
+        "answerText": "{\"name\":\"0xd8dA6BF26964aF9D7eEd9e03E53415D37aA96045\",\"matched\":false,\"matches\":null,\"lists\":null,\"match_score\":null}",
+        "errorText": "",
+        "rawBody": {
+          "result": {
+            "miner_id": "9002",
+            "miner_name": "TxLens",
+            "endpoint": "/sanctions-screening",
+            "result": {
+              "name": "0xd8dA6BF26964aF9D7eEd9e03E53415D37aA96045",
+              "matched": false,
+              "matches": null,
+              "lists": null,
+              "match_score": null
+            },
+            "result_shape": "intent",
+            "format_version": 3,
+            "field_status": {
+              "name": "ok",
+              "matched": "ok",
+              "matches": "missing",
+              "lists": "missing",
+              "match_score": "missing"
+            },
+            "input": {
+              "name": "0xd8dA6BF26964aF9D7eEd9e03E53415D37aA96045"
+            },
+            "input_schema_version": 3,
+            "cost_usd": 0.01,
+            "duration_ms": 929,
+            "timestamp": "2026-11-25T04:14:13.272554957Z",
+            "reasoning": "Intent: miner txlens given by the caller\nMiner: The user is asking to screen a name against the OFAC list, which falls under the SANCTIONS_SCREENING_MATCH_GENERAL intent. The TxLens miner has an endpoint /sanctions-screening that serves this intent. The 'name' parameter from the user's input is mapped to the 'query' field as required by the miner's configuration for this endpoint.",
+            "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+            "intent_version": 1,
+            "signal_hash": "0x8e7f8a8a63033ca6fed1be8f0f23ad3c092e17f93a0c079e81647aebbb61b20d"
+          },
+          "receipt": {
+            "receipt_hash": "0x9e0cb64a827d6d914ff6f833dab4cdda350c36676a398506189333c9147752f9",
+            "rail": "escrow",
+            "payer": "0xdda0fd5da4dc517e0241aa39298154e3dd60de34",
+            "miner": "6121",
+            "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+            "amount_uusdc": "10000",
+            "epoch_id": 53,
+            "settlement": "epoch",
+            "chain": "telegraph",
+            "timestamp": 1795580076
+          }
+        }
+      },
+      "classification": {
+        "signal": "pass",
+        "evidence": "No sanctions match (best fuzzy score 0; lists checked: OFAC/EU/UN).",
+        "detail": "No match. Best fuzzy score 0."
+      }
+    },
+    {
+      "intent": "SOCIAL_BOT_DETECTION_GENERAL",
+      "label": "Social bot detection",
+      "receipt": {
+        "intent": "SOCIAL_BOT_DETECTION_GENERAL",
+        "route": "ask-miner:9002",
+        "ok": true,
+        "status": 200,
+        "exitCode": 0,
+        "startedAt": "2026-11-25T04:14:06.668Z",
+        "finishedAt": "2026-11-25T04:14:19.717Z",
+        "latencyMs": 13049,
+        "jobId": null,
+        "minerId": "9002",
+        "minerName": "TxLens",
+        "fulfillment": null,
+        "fieldStatus": {
+          "account": "ok",
+          "verdict": "rejected",
+          "bot_score": "missing",
+          "signals": "missing"
+        },
+        "costUsd": 0.01,
+        "receipt": {
+          "receipt_hash": "0x355da9fe32d7d20ce20869be162f12440caf96c5c9a50eace76f88fc617d8f13",
+          "rail": "escrow",
+          "payer": "0xdda0fd5da4dc517e0241aa39298154e3dd60de34",
+          "miner": "6121",
+          "intent": "SOCIAL_BOT_DETECTION_GENERAL",
+          "amount_uusdc": "10000",
+          "epoch_id": 53,
+          "settlement": "epoch",
+          "chain": "telegraph",
+          "timestamp": 1795580060
+        },
+        "answerText": "{\"account\":\"@circle\",\"verdict\":null,\"bot_score\":null,\"signals\":null}",
+        "errorText": "",
+        "rawBody": {
+          "result": {
+            "miner_id": "9002",
+            "miner_name": "TxLens",
+            "endpoint": "/social-bot-detection",
+            "result": {
+              "account": "@circle",
+              "verdict": null,
+              "bot_score": null,
+              "signals": null
+            },
+            "result_shape": "intent",
+            "format_version": 3,
+            "field_status": {
+              "account": "ok",
+              "verdict": "rejected",
+              "bot_score": "missing",
+              "signals": "missing"
+            },
+            "input": {
+              "account": "@circle"
+            },
+            "input_schema_version": 3,
+            "cost_usd": 0.01,
+            "duration_ms": 190,
+            "timestamp": "2026-11-25T04:14:13.275510021Z",
+            "reasoning": "Intent: miner txlens given by the caller\nMiner: The user is asking a question that has been classified with the intent SOCIAL_BOT_DETECTION_GENERAL. The TxLens miner has an endpoint /social-bot-detection that explicitly serves this intent. The endpoint requires a 'query' parameter, which is constructed by combining a standard prefix with the provided account handle from the user's input.",
+            "intent": "SOCIAL_BOT_DETECTION_GENERAL",
+            "intent_version": 1,
+            "signal_hash": "0x612ff7fff7efc1fcee5dd3429693aa14ceb6f7d26dbe1af1d6e43a6b4488ebf8"
+          },
+          "receipt": {
+            "receipt_hash": "0x355da9fe32d7d20ce20869be162f12440caf96c5c9a50eace76f88fc617d8f13",
+            "rail": "escrow",
+            "payer": "0xdda0fd5da4dc517e0241aa39298154e3dd60de34",
+            "miner": "6121",
+            "intent": "SOCIAL_BOT_DETECTION_GENERAL",
+            "amount_uusdc": "10000",
+            "epoch_id": 53,
+            "settlement": "epoch",
+            "chain": "telegraph",
+            "timestamp": 1795580060
+          }
+        }
+      },
+      "classification": {
+        "signal": "inconclusive",
+        "evidence": "Miner answered but gave no clear pass/flag — needs human read.",
+        "detail": "{\"account\":\"@circle\",\"verdict\":null,\"bot_score\":null,\"signals\":null}"
+      }
+    },
+    {
+      "intent": "CODE_REVIEW_GENERAL",
+      "label": "Code review",
+      "receipt": {
+        "intent": "CODE_REVIEW_GENERAL",
+        "route": "ask-miner:9002",
+        "ok": false,
+        "status": 400,
+        "exitCode": 1,
+        "startedAt": "2026-11-25T04:14:06.671Z",
+        "finishedAt": "2026-11-25T04:14:10.508Z",
+        "latencyMs": 3837,
+        "jobId": null,
+        "minerId": null,
+        "minerName": null,
+        "fulfillment": null,
+        "fieldStatus": null,
+        "costUsd": null,
+        "receipt": null,
+        "answerText": "",
+        "errorText": "{\"error\":\"invalid_params\",\"intent\":\"CODE_REVIEW_GENERAL\",\"message\":\"Some inputs were not accepted. code: code: is 11012 characters, over the 2000 limit\",\"problems\":[{\"param\":\"code\",\"code\":\"size\",\"message\":\"code: is 11012 characters, over the 2000 limit\"}],\"schema_version\":3}",
+        "rawBody": {
+          "error": "{\"error\":\"invalid_params\",\"intent\":\"CODE_REVIEW_GENERAL\",\"message\":\"Some inputs were not accepted. code: code: is 11012 characters, over the 2000 limit\",\"problems\":[{\"param\":\"code\",\"code\":\"size\",\"message\":\"code: is 11012 characters, over the 2000 limit\"}],\"schema_version\":3}"
+        }
+      },
+      "classification": {
+        "signal": "error",
+        "evidence": "Ask failed (400): {\"error\":\"invalid_params\",\"intent\":\"CODE_REVIEW_GENERAL\",\"message\":\"Some inputs were not accepted. code: code: is 11012 characters, over the 2000 limit\",\"problems\":[{\"param\":\"code\",\"code\":\"size\",\"mess",
+        "detail": "{\"error\":\"invalid_params\",\"intent\":\"CODE_REVIEW_GENERAL\",\"message\":\"Some inputs were not accepted. code: code: is 11012 characters, over the 2000 limit\",\"problems\":[{\"param\":\"code\",\"code\":\"size\",\"message\":\"code: is 11012 characters, over the 2000 limit\"}],\"schema_version\":3}"
+      }
+    }
+  ]
+}
