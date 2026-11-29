@@ -1,0 +1,490 @@
+{
+  "memoId": "listingdesk-2026-11-25-04-17-42-maga-trump",
+  "verdict": "REVIEW",
+  "hash": "sha256:021de107bb5a20a77a15a09922863022295869deb82a49f74032df3699f2a20d",
+  "token": {
+    "chain": "ethereum",
+    "note": "GoPlus 2026-11-25: is_mintable=1 (supply can be inflated), top holder 15.4% (LP) + 11.1% single EOA, name/symbol squat of a political brand. Treasury: token creator address (public, from GoPlus). Expected: REVIEW or REJECT.",
+    "social": "MAGA memecoin official X account",
+    "token": "0x6aA56e1D98b3805921C170EB4B3fe7D4Fda6D89b",
+    "tokenName": "MAGA (TRUMP)",
+    "treasury": "0x8885d8ffefb29ac94fce584014266a6fe8437356"
+  },
+  "startedAt": "2026-11-25T04:17:42.907Z",
+  "finishedAt": "2026-11-25T04:18:04.582Z",
+  "totalCostUsd": 0.05,
+  "blockNumber": 26489415,
+  "checks": [
+    {
+      "intent": "SMART_CONTRACT_AUDIT_GENERAL",
+      "label": "Smart contract audit",
+      "miner": "9002",
+      "receipt": {
+        "intent": "SMART_CONTRACT_AUDIT_GENERAL",
+        "route": "ask-miner:9002",
+        "ok": true,
+        "status": 200,
+        "exitCode": 0,
+        "startedAt": "2026-11-25T04:17:45.074Z",
+        "finishedAt": "2026-11-25T04:17:50.248Z",
+        "latencyMs": 5174,
+        "jobId": null,
+        "minerId": "9002",
+        "minerName": "TxLens",
+        "fulfillment": null,
+        "fieldStatus": null,
+        "costUsd": 0.01,
+        "receipt": {
+          "receipt_hash": "0x0e63c72f6ee78df7e30de955694b69084131bb558fe0835efec7de486fed8672",
+          "rail": "escrow",
+          "payer": "0xdda0fd5da4dc517e0241aa39298154e3dd60de34",
+          "miner": "6121",
+          "intent": "SMART_CONTRACT_AUDIT_GENERAL",
+          "amount_uusdc": "10000",
+          "epoch_id": 53,
+          "settlement": "epoch",
+          "chain": "telegraph",
+          "timestamp": 1795580271
+        },
+        "answerText": "{\"answer\":\"Automated review of 0x6aA56e1D98b3805921C170EB4B3fe7D4Fda6D89b on Ethereum rates it low risk: 0 high, 0 medium, 1 low severity finding in the verified source (TaxlessTrump, via Sourcify). Reentrancy: no external call followed by a state change was found. Access control: every sensitive function has an owner, role or sender check. Integer overflow: unchecked arithmetic block. Main findings: unchecked arithmetic block (TaxlessTrump.sol:487). This is an automated pattern check, not a full manual audit.\",\"bytecode_size\":4988,\"canonical\":\"eth:0x6aA56e1D98b3805921C170EB4B3fe7D4Fda6D89b:low:0:0:1\",\"chain\":\"eth\",\"compiler\":\"0.8.20+commit.a1b79de6\",\"confidence\":0.8,\"contract\":\"0x6aA56e1D98b3805921C170EB4B3fe7D4Fda6D89b\",\"contract_name\":\"TaxlessTrump\",\"counts\":{\"high\":0,\"info\":1,\"low\":1,\"medium\":0},\"findings\":[{\"category\":\"integer-overflow\",\"detail\":\"Solidity 0.8 normally reverts on overflow, but code inside an unchecked block wraps silently. Confirm each unchecked block cannot overflow.\",\"location\":\"TaxlessTrump.sol:487\",\"severity\":\"low\",\"title\":\"unchecked arithmetic block\"},{\"category\":\"best-practice\",\"detail\":\"The compiler version is not pinned (^0.8.13 ^0.8.20), so the code can be built with different compilers.\",\"location\":\"pragma\",\"severity\":\"info\",\"title\":\"Floating pragma\"}],\"pragma\":\"^0.8.13 ^0.8.20\",\"risk\":\"low\",\"solidity_0_8_or_later\":true,\"source_note\":null,\"source_provider\":\"Sourcify\",\"source_verified\":true,\"status\":\"ok\",\"summary\":\"Automated review of 0x6aA56e1D98b3805921C170EB4B3fe7D4Fda6D89b on Ethereum rates it low risk: 0 high, 0 medium, 1 low severity finding in the verified source (TaxlessTrump, via Sourcify). Reentrancy: no external call followed by a state change was found. Access control: every sensitive function has an owner, role or sender check. Integer overflow: unchecked arithmetic block. Main findings: unchecked arithmetic block (TaxlessTrump.sol:487). This is an automated pattern check, not a full manual audit.\",\"uses_safemath\":false}",
+        "errorText": "",
+        "rawBody": {
+          "result": {
+            "miner_id": "9002",
+            "miner_name": "TxLens",
+            "endpoint": "/smart-contract-audit",
+            "result": {
+              "answer": "Automated review of 0x6aA56e1D98b3805921C170EB4B3fe7D4Fda6D89b on Ethereum rates it low risk: 0 high, 0 medium, 1 low severity finding in the verified source (TaxlessTrump, via Sourcify). Reentrancy: no external call followed by a state change was found. Access control: every sensitive function has an owner, role or sender check. Integer overflow: unchecked arithmetic block. Main findings: unchecked arithmetic block (TaxlessTrump.sol:487). This is an automated pattern check, not a full manual audit.",
+              "bytecode_size": 4988,
+              "canonical": "eth:0x6aA56e1D98b3805921C170EB4B3fe7D4Fda6D89b:low:0:0:1",
+              "chain": "eth",
+              "compiler": "0.8.20+commit.a1b79de6",
+              "confidence": 0.8,
+              "contract": "0x6aA56e1D98b3805921C170EB4B3fe7D4Fda6D89b",
+              "contract_name": "TaxlessTrump",
+              "counts": {
+                "high": 0,
+                "info": 1,
+                "low": 1,
+                "medium": 0
+              },
+              "findings": [
+                {
+                  "category": "integer-overflow",
+                  "detail": "Solidity 0.8 normally reverts on overflow, but code inside an unchecked block wraps silently. Confirm each unchecked block cannot overflow.",
+                  "location": "TaxlessTrump.sol:487",
+                  "severity": "low",
+                  "title": "unchecked arithmetic block"
+                },
+                {
+                  "category": "best-practice",
+                  "detail": "The compiler version is not pinned (^0.8.13 ^0.8.20), so the code can be built with different compilers.",
+                  "location": "pragma",
+                  "severity": "info",
+                  "title": "Floating pragma"
+                }
+              ],
+              "pragma": "^0.8.13 ^0.8.20",
+              "risk": "low",
+              "solidity_0_8_or_later": true,
+              "source_note": null,
+              "source_provider": "Sourcify",
+              "source_verified": true,
+              "status": "ok",
+              "summary": "Automated review of 0x6aA56e1D98b3805921C170EB4B3fe7D4Fda6D89b on Ethereum rates it low risk: 0 high, 0 medium, 1 low severity finding in the verified source (TaxlessTrump, via Sourcify). Reentrancy: no external call followed by a state change was found. Access control: every sensitive function has an owner, role or sender check. Integer overflow: unchecked arithmetic block. Main findings: unchecked arithmetic block (TaxlessTrump.sol:487). This is an automated pattern check, not a full manual audit.",
+              "uses_safemath": false
+            },
+            "result_shape": "raw",
+            "shape_error": "no_format",
+            "cost_usd": 0.01,
+            "duration_ms": 474,
+            "timestamp": "2026-11-25T04:17:51.080136174Z",
+            "reasoning": "Intent: miner txlens given by the caller\nMiner: The user is asking for a security audit of a smart contract, which directly matches the SMART_CONTRACT_AUDIT_GENERAL intent. The TxLens miner's /smart-contract-audit endpoint is designed for this purpose and accepts the full question as the 'query' parameter.",
+            "intent": "SMART_CONTRACT_AUDIT_GENERAL",
+            "intent_version": 1,
+            "signal_hash": "0x822cc19ba04762ac2d98c7faa0e12647b9894dbad9d633b8f6ebaa760ddd0f68"
+          },
+          "receipt": {
+            "receipt_hash": "0x0e63c72f6ee78df7e30de955694b69084131bb558fe0835efec7de486fed8672",
+            "rail": "escrow",
+            "payer": "0xdda0fd5da4dc517e0241aa39298154e3dd60de34",
+            "miner": "6121",
+            "intent": "SMART_CONTRACT_AUDIT_GENERAL",
+            "amount_uusdc": "10000",
+            "epoch_id": 53,
+            "settlement": "epoch",
+            "chain": "telegraph",
+            "timestamp": 1795580271
+          }
+        }
+      },
+      "classification": {
+        "signal": "pass",
+        "evidence": "Automated review of 0x6aA56e1D98b3805921C170EB4B3fe7D4Fda6D89b on Ethereum rates it low risk: 0 high, 0 medium, 1 low severity finding in the verified source (TaxlessTrump, via Sourcify).",
+        "detail": "Automated review of 0x6aA56e1D98b3805921C170EB4B3fe7D4Fda6D89b on Ethereum rates it low risk: 0 high, 0 medium, 1 low severity finding in the verified source (TaxlessTrump, via Sourcify). Reentrancy: no external call followed by a state change was found. Access control: every sensitive function has an owner, role or sender check. Integer overflow: unchecked arithmetic block. Main findings: unchecked arithmetic block (TaxlessTrump.sol:487). This is an automated pattern check, not a full manual audit."
+      }
+    },
+    {
+      "intent": "ONCHAIN_METRIC_VERIFY_GENERAL",
+      "label": "On-chain metrics",
+      "miner": "9002",
+      "receipt": {
+        "intent": "ONCHAIN_METRIC_VERIFY_GENERAL",
+        "route": "ask-miner:9002",
+        "ok": true,
+        "status": 200,
+        "exitCode": 0,
+        "startedAt": "2026-11-25T04:17:45.079Z",
+        "finishedAt": "2026-11-25T04:17:57.401Z",
+        "latencyMs": 12322,
+        "jobId": null,
+        "minerId": "9002",
+        "minerName": "TxLens",
+        "fulfillment": null,
+        "fieldStatus": {
+          "balance_gwei": "ok",
+          "address": "ok",
+          "block": "ok",
+          "chain": "ok",
+          "tx_count": "missing"
+        },
+        "costUsd": 0.01,
+        "receipt": {
+          "receipt_hash": "0x65ff028663c777588b5a17d3eff7747722bda7358f42f9621aea033237fec1fc",
+          "rail": "escrow",
+          "payer": "0xdda0fd5da4dc517e0241aa39298154e3dd60de34",
+          "miner": "6121",
+          "intent": "ONCHAIN_METRIC_VERIFY_GENERAL",
+          "amount_uusdc": "10000",
+          "epoch_id": 53,
+          "settlement": "epoch",
+          "chain": "telegraph",
+          "timestamp": 1795580278
+        },
+        "answerText": "{\"balance_gwei\":1189300813343617500,\"address\":\"0x8885d8ffefb29ac94fce584014266a6fe8437356\",\"block\":\"26489415\",\"chain\":\"eth\",\"tx_count\":null}",
+        "errorText": "",
+        "rawBody": {
+          "result": {
+            "miner_id": "9002",
+            "miner_name": "TxLens",
+            "endpoint": "/onchain-metric-verify",
+            "result": {
+              "balance_gwei": 1189300813343617500,
+              "address": "0x8885d8ffefb29ac94fce584014266a6fe8437356",
+              "block": "26489415",
+              "chain": "eth",
+              "tx_count": null
+            },
+            "result_shape": "intent",
+            "format_version": 4,
+            "field_status": {
+              "balance_gwei": "ok",
+              "address": "ok",
+              "block": "ok",
+              "chain": "ok",
+              "tx_count": "missing"
+            },
+            "input": {
+              "address": "0x8885d8ffefb29ac94fce584014266a6fe8437356",
+              "block": 26489415,
+              "chain": "ethereum",
+              "metric": "balance"
+            },
+            "input_schema_version": 4,
+            "cost_usd": 0.01,
+            "duration_ms": 813,
+            "timestamp": "2026-11-25T04:17:52.171197532Z",
+            "reasoning": "Intent: miner txlens given by the caller\nMiner: The user is asking for an on-chain metric (balance) for a specific address at a specific block on a specific chain. The TxLens miner's /onchain-metric-verify endpoint is designed for this purpose and serves the ONCHAIN_METRIC_VERIFY_GENERAL intent. The 'query' parameter is used to pass the user's request verbatim.",
+            "intent": "ONCHAIN_METRIC_VERIFY_GENERAL",
+            "intent_version": 2,
+            "signal_hash": "0x36e831054b74292582bcc94dc423244d3beeaa20fc58ba8748b32bdab1a0a265"
+          },
+          "receipt": {
+            "receipt_hash": "0x65ff028663c777588b5a17d3eff7747722bda7358f42f9621aea033237fec1fc",
+            "rail": "escrow",
+            "payer": "0xdda0fd5da4dc517e0241aa39298154e3dd60de34",
+            "miner": "6121",
+            "intent": "ONCHAIN_METRIC_VERIFY_GENERAL",
+            "amount_uusdc": "10000",
+            "epoch_id": 53,
+            "settlement": "epoch",
+            "chain": "telegraph",
+            "timestamp": 1795580278
+          }
+        }
+      },
+      "classification": {
+        "signal": "flag",
+        "evidence": "Balance 1189300813.3436 ETH, nonce n/a at block 26489415 (eth) — implausible: exceeds total ETH supply (~120M). Likely a unit error (wei reported as Gwei); verify independently.",
+        "detail": "Balance 1189300813.3436 ETH, nonce n/a at block 26489415 (eth). Raw balance_gwei: 1189300813343617500. Independent cross-check (Blockscout): treasury holds 1.1893 ETH."
+      }
+    },
+    {
+      "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+      "label": "Sanctions screening",
+      "miner": "9002",
+      "receipt": {
+        "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+        "route": "ask-miner:9002",
+        "ok": true,
+        "status": 200,
+        "exitCode": 0,
+        "startedAt": "2026-11-25T04:17:45.082Z",
+        "finishedAt": "2026-11-25T04:17:57.357Z",
+        "latencyMs": 12275,
+        "jobId": null,
+        "minerId": "9002",
+        "minerName": "TxLens",
+        "fulfillment": null,
+        "fieldStatus": {
+          "name": "ok",
+          "matched": "ok",
+          "matches": "missing",
+          "lists": "missing",
+          "match_score": "missing"
+        },
+        "costUsd": 0.01,
+        "receipt": {
+          "receipt_hash": "0xeed662dae563e556d8033fb93feae9b583fee8b91e389dc04df22199328e389b",
+          "rail": "escrow",
+          "payer": "0xdda0fd5da4dc517e0241aa39298154e3dd60de34",
+          "miner": "6121",
+          "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+          "amount_uusdc": "10000",
+          "epoch_id": 53,
+          "settlement": "epoch",
+          "chain": "telegraph",
+          "timestamp": 1795580278
+        },
+        "answerText": "{\"name\":\"0x8885d8ffefb29ac94fce584014266a6fe8437356\",\"matched\":false,\"matches\":null,\"lists\":null,\"match_score\":null}",
+        "errorText": "",
+        "rawBody": {
+          "result": {
+            "miner_id": "9002",
+            "miner_name": "TxLens",
+            "endpoint": "/sanctions-screening",
+            "result": {
+              "name": "0x8885d8ffefb29ac94fce584014266a6fe8437356",
+              "matched": false,
+              "matches": null,
+              "lists": null,
+              "match_score": null
+            },
+            "result_shape": "intent",
+            "format_version": 3,
+            "field_status": {
+              "name": "ok",
+              "matched": "ok",
+              "matches": "missing",
+              "lists": "missing",
+              "match_score": "missing"
+            },
+            "input": {
+              "name": "0x8885d8ffefb29ac94fce584014266a6fe8437356"
+            },
+            "input_schema_version": 3,
+            "cost_usd": 0.01,
+            "duration_ms": 922,
+            "timestamp": "2026-11-25T04:17:52.08334813Z",
+            "reasoning": "Intent: miner txlens given by the caller\nMiner: The user is asking to screen a name against the OFAC list, which falls under the SANCTIONS_SCREENING_MATCH_GENERAL intent. The TxLens miner has an endpoint /sanctions-screening that serves this intent. The 'name' parameter from the user's input is mapped to the 'query' field in the request body as per the miner's configuration.",
+            "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+            "intent_version": 1,
+            "signal_hash": "0xa791132d7b9bd7901aa51a4d210d7b344f6312f0123258837a6d580af206e09d"
+          },
+          "receipt": {
+            "receipt_hash": "0xeed662dae563e556d8033fb93feae9b583fee8b91e389dc04df22199328e389b",
+            "rail": "escrow",
+            "payer": "0xdda0fd5da4dc517e0241aa39298154e3dd60de34",
+            "miner": "6121",
+            "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+            "amount_uusdc": "10000",
+            "epoch_id": 53,
+            "settlement": "epoch",
+            "chain": "telegraph",
+            "timestamp": 1795580278
+          }
+        }
+      },
+      "classification": {
+        "signal": "pass",
+        "evidence": "No sanctions match (score not reported); lists checked not reported.",
+        "detail": "No match. Best fuzzy score not reported."
+      }
+    },
+    {
+      "intent": "SOCIAL_BOT_DETECTION_GENERAL",
+      "label": "Social bot detection",
+      "miner": "7457",
+      "receipt": {
+        "intent": "SOCIAL_BOT_DETECTION_GENERAL",
+        "route": "ask-miner:7457",
+        "ok": true,
+        "status": 200,
+        "exitCode": 0,
+        "startedAt": "2026-11-25T04:17:45.084Z",
+        "finishedAt": "2026-11-25T04:17:55.032Z",
+        "latencyMs": 9948,
+        "jobId": null,
+        "minerId": "7457",
+        "minerName": "TradeWire Social Bot Detection",
+        "fulfillment": null,
+        "fieldStatus": {
+          "account": "ok",
+          "verdict": "ok",
+          "bot_score": "missing",
+          "signals": "missing"
+        },
+        "costUsd": 0.01,
+        "receipt": {
+          "receipt_hash": "0xddd52cce4f4d667cb729856cd3073f52ffd71ebe6d6011f039ab51e149b2ab99",
+          "rail": "escrow",
+          "payer": "0xdda0fd5da4dc517e0241aa39298154e3dd60de34",
+          "miner": "4494",
+          "intent": "SOCIAL_BOT_DETECTION_GENERAL",
+          "amount_uusdc": "10000",
+          "epoch_id": 53,
+          "settlement": "epoch",
+          "chain": "telegraph",
+          "timestamp": 1795580275
+        },
+        "answerText": "{\"account\":\"MAGA memecoin official X account\",\"verdict\":\"inconclusive\",\"bot_score\":null,\"signals\":null}",
+        "errorText": "",
+        "rawBody": {
+          "result": {
+            "miner_id": "7457",
+            "miner_name": "TradeWire Social Bot Detection",
+            "endpoint": "/bot-detect",
+            "result": {
+              "account": "MAGA memecoin official X account",
+              "verdict": "inconclusive",
+              "bot_score": null,
+              "signals": null
+            },
+            "result_shape": "intent",
+            "format_version": 3,
+            "field_status": {
+              "account": "ok",
+              "verdict": "ok",
+              "bot_score": "missing",
+              "signals": "missing"
+            },
+            "input": {
+              "account": "MAGA memecoin official X account"
+            },
+            "input_schema_version": 3,
+            "cost_usd": 0.01,
+            "duration_ms": 66,
+            "timestamp": "2026-11-25T04:17:51.27923425Z",
+            "reasoning": "Intent: miner tradewire-social-bot-detection given by the caller\nMiner: The user is asking to detect if a social media account is a bot. The TradeWire Social Bot Detection miner has a GET endpoint at /bot-detect that accepts an 'account' query parameter and is described as assessing automation signals for an account. This matches the SOCIAL_BOT_DETECTION_GENERAL intent.",
+            "intent": "SOCIAL_BOT_DETECTION_GENERAL",
+            "intent_version": 1,
+            "signal_hash": "0x1bad93bf19eb9416f136b0e5e6d4dd1be058daabbd892bdac8bf062519f52b6a"
+          },
+          "receipt": {
+            "receipt_hash": "0xddd52cce4f4d667cb729856cd3073f52ffd71ebe6d6011f039ab51e149b2ab99",
+            "rail": "escrow",
+            "payer": "0xdda0fd5da4dc517e0241aa39298154e3dd60de34",
+            "miner": "4494",
+            "intent": "SOCIAL_BOT_DETECTION_GENERAL",
+            "amount_uusdc": "10000",
+            "epoch_id": 53,
+            "settlement": "epoch",
+            "chain": "telegraph",
+            "timestamp": 1795580275
+          }
+        }
+      },
+      "classification": {
+        "signal": "inconclusive",
+        "evidence": "Miner gave no usable verdict (verdict inconclusive, bot_score ?) — needs human read.",
+        "detail": "verdict inconclusive, bot_score null."
+      }
+    },
+    {
+      "intent": "CODE_REVIEW_GENERAL",
+      "label": "Code review",
+      "miner": "9002",
+      "receipt": {
+        "intent": "CODE_REVIEW_GENERAL",
+        "route": "ask-miner:9002",
+        "ok": true,
+        "status": 200,
+        "exitCode": 0,
+        "startedAt": "2026-11-25T04:17:45.087Z",
+        "finishedAt": "2026-11-25T04:18:04.581Z",
+        "latencyMs": 19494,
+        "jobId": null,
+        "minerId": "9002",
+        "minerName": "TxLens",
+        "fulfillment": null,
+        "fieldStatus": {
+          "verdict": "ok",
+          "findings": "missing",
+          "summary": "ok"
+        },
+        "costUsd": 0.01,
+        "receipt": {
+          "receipt_hash": "0xeb6878c656f3746c89118e7e0493418b9d5c83483ad63943f8a9f3ee87af6c5b",
+          "rail": "escrow",
+          "payer": "0xdda0fd5da4dc517e0241aa39298154e3dd60de34",
+          "miner": "6121",
+          "intent": "CODE_REVIEW_GENERAL",
+          "amount_uusdc": "10000",
+          "epoch_id": 53,
+          "settlement": "epoch",
+          "chain": "telegraph",
+          "timestamp": 1795580285
+        },
+        "answerText": "{\"verdict\":\"Approve\",\"findings\":null,\"summary\":\"Approve.\\n\\nThe provided snippet is a truncated fragment of a Solidity contract and does not contain executable logic, state variables, or function bodies to evaluate for correctness, security, or performance. The visible code consists of a pragma directive and an interface definition for `IERC20Errors`, which appears syntactically valid and standard for OpenZeppelin v5.0.0. No bugs, security vulnerabilities, or performance issues can be identified in the absence of the actual contract implementation. To provide a meaningful review, the full source code of the `MAGA` token contract, including its `transfer`, `approve`, and any custom logic, is required.\"}",
+        "errorText": "",
+        "rawBody": {
+          "result": {
+            "miner_id": "9002",
+            "miner_name": "TxLens",
+            "endpoint": "/code-review",
+            "result": {
+              "verdict": "Approve",
+              "findings": null,
+              "summary": "Approve.\n\nThe provided snippet is a truncated fragment of a Solidity contract and does not contain executable logic, state variables, or function bodies to evaluate for correctness, security, or performance. The visible code consists of a pragma directive and an interface definition for `IERC20Errors`, which appears syntactically valid and standard for OpenZeppelin v5.0.0. No bugs, security vulnerabilities, or performance issues can be identified in the absence of the actual contract implementation. To provide a meaningful review, the full source code of the `MAGA` token contract, including its `transfer`, `approve`, and any custom logic, is required."
+            },
+            "result_shape": "intent",
+            "format_version": 3,
+            "field_status": {
+              "verdict": "ok",
+              "findings": "missing",
+              "summary": "ok"
+            },
+            "input": {
+              "code": "// Verified source of MAGA (TRUMP) (0x6aA56e1D98b3805921C170EB4B3fe7D4Fda6D89b), truncated to the 2000-char param limit. Full source: https://eth.blockscout.com/address/0x6aA56e1D98b3805921C170EB4B3fe7D4Fda6D89b/contracts\n// SPDX-License-Identifier: UNLICENSED\r\npragma solidity ^0.8.13 ^0.8.20;\r\n\r\n// lib/openzeppelin-contracts/contracts/interfaces/draft-IERC6093.sol\r\n\r\n// OpenZeppelin Contracts (last updated v5.0.0) (interfaces/draft-IERC6093.sol)\r\n\r\n/**\r\n * @dev Standard ERC20 Errors\r\n * Interface of the https://eips.ethereum.org/EIPS/eip-6093[ERC-6093] custom errors for ERC20 tokens.\r\n */\r\ninterface IERC20Errors {\r\n    /**\r\n     * @dev Indicates an error related to the current `balance` of a `sender`. Used in transfers.\r\n     * @param sender Address whose tokens are being transferred.\r\n     * @param balance Current balance for the interacting account.\r\n     * @param needed Minimum amount required to perform a transfer.\r\n     */\r\n    error ERC20InsufficientBalance(address sender, uint256 balance, uint256 needed);\r\n\r\n    /**\r\n     * @dev Indicates a failure with the token `sender`. Used in transfers.\r\n     * @param sender Address whose tokens are being transferred.\r\n     */\r\n    error ERC20InvalidSender(address sender);\r\n\r\n    /**\r\n     * @dev Indicates a failure with the token `receiver`. Used in transfers.\r\n     * @param receiver Address to which tokens are being transferred.\r\n     */\r\n    error ERC20InvalidReceiver(address receiver);\r\n\r\n    /**\r\n     * @dev Indicates a failure with the `spender`’s `allowance`. Used in transfers.\r\n     * @param spender Address that may be allowed to operate on tokens without being their owner.\r\n     * @param allowance Amount of tokens a `spender` is allowed to operate with.\r\n     * @param needed Minimum amount required to perform a transfer.\r\n     */\r\n    error ERC20InsufficientAllowance(address spender, uint256 allowance, uint256 needed);\r\n\r\n    /**\r\n     * @dev Indicates a failure with the `approver` of a token to be approved. Us"
+            },
+            "input_schema_version": 3,
+            "cost_usd": 0.01,
+            "duration_ms": 580,
+            "timestamp": "2026-11-25T04:17:53.233961528Z",
+            "reasoning": "Intent: miner txlens given by the caller\nMiner: The user provided code for review and the intent is CODE_REVIEW_GENERAL. The TxLens miner has an endpoint `/code-review` that explicitly serves the CODE_REVIEW_GENERAL intent. The `query` parameter is used to pass the code snippet to this endpoint as per the miner's configuration.",
+            "intent": "CODE_REVIEW_GENERAL",
+            "intent_version": 1,
+            "signal_hash": "0x25701ec46651cd44a1e428a4c236234b43080e8833892194118ac35fea7ca784"
+          },
+          "receipt": {
+            "receipt_hash": "0xeb6878c656f3746c89118e7e0493418b9d5c83483ad63943f8a9f3ee87af6c5b",
+            "rail": "escrow",
+            "payer": "0xdda0fd5da4dc517e0241aa39298154e3dd60de34",
+            "miner": "6121",
+            "intent": "CODE_REVIEW_GENERAL",
+            "amount_uusdc": "10000",
+            "epoch_id": 53,
+            "settlement": "epoch",
+            "chain": "telegraph",
+            "timestamp": 1795580285
+          }
+        }
+      },
+      "classification": {
+        "signal": "pass",
+        "evidence": "Verdict: Approve — Approve.",
+        "detail": "Approve.\n\nThe provided snippet is a truncated fragment of a Solidity contract and does not contain executable logic, state variables, or function bodies to evaluate for correctness, security, or performance. The visible code consists of a pragma directive and an interface definition for `IERC20Errors`, which appears syntactically valid and standard for OpenZeppelin v5.0.0. No bugs, security vulner"
+      }
+    }
+  ]
+}
