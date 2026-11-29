@@ -1,0 +1,483 @@
+{
+  "memoId": "listingdesk-2026-11-25-04-18-17-dai",
+  "verdict": "REVIEW",
+  "hash": "sha256:d740d27b98c11ae562daaf95a1d370321f89c9f7530305a6674675d3d2484f39",
+  "token": {
+    "chain": "ethereum",
+    "note": "MakerDAO DAI — plain ERC-20, no proxy. Candidate for a clean LIST memo. Treasury stand-in: vitalik.eth (public address).",
+    "social": "@MakerDAO",
+    "token": "0x6B175474E89094C44Da98b954EedeAC495271d0F",
+    "tokenName": "DAI",
+    "treasury": "0xd8dA6BF26964aF9D7eEd9e03E53415D37aA96045"
+  },
+  "startedAt": "2026-11-25T04:18:17.646Z",
+  "finishedAt": "2026-11-25T04:18:42.584Z",
+  "totalCostUsd": 0.05,
+  "blockNumber": 26489693,
+  "checks": [
+    {
+      "intent": "SMART_CONTRACT_AUDIT_GENERAL",
+      "label": "Smart contract audit",
+      "miner": "9002",
+      "receipt": {
+        "intent": "SMART_CONTRACT_AUDIT_GENERAL",
+        "route": "ask-miner:9002",
+        "ok": true,
+        "status": 200,
+        "exitCode": 0,
+        "startedAt": "2026-11-25T04:18:20.106Z",
+        "finishedAt": "2026-11-25T04:18:26.327Z",
+        "latencyMs": 6221,
+        "jobId": null,
+        "minerId": "9002",
+        "minerName": "TxLens",
+        "fulfillment": null,
+        "fieldStatus": null,
+        "costUsd": 0.01,
+        "receipt": {
+          "receipt_hash": "0x38f209cd7984066b38a9a073c36c7558b08b4d342b0bafc03ca2d20ba231d3c9",
+          "rail": "escrow",
+          "payer": "0xdda0fd5da4dc517e0241aa39298154e3dd60de34",
+          "miner": "6121",
+          "intent": "SMART_CONTRACT_AUDIT_GENERAL",
+          "amount_uusdc": "10000",
+          "epoch_id": 53,
+          "settlement": "epoch",
+          "chain": "telegraph",
+          "timestamp": 1795580307
+        },
+        "answerText": "{\"answer\":\"Automated review of 0x6B175474E89094C44Da98b954EedeAC495271d0F on Ethereum rates it medium risk: 0 high, 1 medium, 0 low severity finding in the verified source (Dai, via Sourcify). Reentrancy: no external call followed by a state change was found. Access control: every sensitive function has an owner, role or sender check. Integer overflow: Solidity 0.5.12 without SafeMath. Main findings: Solidity 0.5.12 without SafeMath (pragma). This is an automated pattern check, not a full manual audit.\",\"bytecode_size\":7852,\"canonical\":\"eth:0x6B175474E89094C44Da98b954EedeAC495271d0F:medium:0:1:0\",\"chain\":\"eth\",\"compiler\":\"0.5.12+commit.7709ece9\",\"confidence\":0.8,\"contract\":\"0x6B175474E89094C44Da98b954EedeAC495271d0F\",\"contract_name\":\"Dai\",\"counts\":{\"high\":0,\"info\":0,\"low\":0,\"medium\":1},\"findings\":[{\"category\":\"integer-overflow\",\"detail\":\"Before Solidity 0.8, arithmetic wraps around silently on overflow and underflow, and this code does not use SafeMath, so any arithmetic without its own range check can be pushed past its limits.\",\"location\":\"pragma\",\"severity\":\"medium\",\"title\":\"Solidity 0.5.12 without SafeMath\"}],\"pragma\":\"0.5.12\",\"risk\":\"medium\",\"solidity_0_8_or_later\":false,\"source_note\":null,\"source_provider\":\"Sourcify\",\"source_verified\":true,\"status\":\"ok\",\"summary\":\"Automated review of 0x6B175474E89094C44Da98b954EedeAC495271d0F on Ethereum rates it medium risk: 0 high, 1 medium, 0 low severity finding in the verified source (Dai, via Sourcify). Reentrancy: no external call followed by a state change was found. Access control: every sensitive function has an owner, role or sender check. Integer overflow: Solidity 0.5.12 without SafeMath. Main findings: Solidity 0.5.12 without SafeMath (pragma). This is an automated pattern check, not a full manual audit.\",\"uses_safemath\":false}",
+        "errorText": "",
+        "rawBody": {
+          "result": {
+            "miner_id": "9002",
+            "miner_name": "TxLens",
+            "endpoint": "/smart-contract-audit",
+            "result": {
+              "answer": "Automated review of 0x6B175474E89094C44Da98b954EedeAC495271d0F on Ethereum rates it medium risk: 0 high, 1 medium, 0 low severity finding in the verified source (Dai, via Sourcify). Reentrancy: no external call followed by a state change was found. Access control: every sensitive function has an owner, role or sender check. Integer overflow: Solidity 0.5.12 without SafeMath. Main findings: Solidity 0.5.12 without SafeMath (pragma). This is an automated pattern check, not a full manual audit.",
+              "bytecode_size": 7852,
+              "canonical": "eth:0x6B175474E89094C44Da98b954EedeAC495271d0F:medium:0:1:0",
+              "chain": "eth",
+              "compiler": "0.5.12+commit.7709ece9",
+              "confidence": 0.8,
+              "contract": "0x6B175474E89094C44Da98b954EedeAC495271d0F",
+              "contract_name": "Dai",
+              "counts": {
+                "high": 0,
+                "info": 0,
+                "low": 0,
+                "medium": 1
+              },
+              "findings": [
+                {
+                  "category": "integer-overflow",
+                  "detail": "Before Solidity 0.8, arithmetic wraps around silently on overflow and underflow, and this code does not use SafeMath, so any arithmetic without its own range check can be pushed past its limits.",
+                  "location": "pragma",
+                  "severity": "medium",
+                  "title": "Solidity 0.5.12 without SafeMath"
+                }
+              ],
+              "pragma": "0.5.12",
+              "risk": "medium",
+              "solidity_0_8_or_later": false,
+              "source_note": null,
+              "source_provider": "Sourcify",
+              "source_verified": true,
+              "status": "ok",
+              "summary": "Automated review of 0x6B175474E89094C44Da98b954EedeAC495271d0F on Ethereum rates it medium risk: 0 high, 1 medium, 0 low severity finding in the verified source (Dai, via Sourcify). Reentrancy: no external call followed by a state change was found. Access control: every sensitive function has an owner, role or sender check. Integer overflow: Solidity 0.5.12 without SafeMath. Main findings: Solidity 0.5.12 without SafeMath (pragma). This is an automated pattern check, not a full manual audit.",
+              "uses_safemath": false
+            },
+            "result_shape": "raw",
+            "shape_error": "no_format",
+            "cost_usd": 0.01,
+            "duration_ms": 1116,
+            "timestamp": "2026-11-25T04:18:27.162882279Z",
+            "reasoning": "Intent: miner txlens given by the caller\nMiner: The user is asking to audit a smart contract for specific vulnerabilities. The TxLens miner's `/smart-contract-audit` endpoint is designed for this purpose, as indicated by its description which includes intents like SMART_CONTRACT_AUDIT_GENERAL and mentions checking for reentrancy, access control, and other security issues. The `query` parameter is used to pass the full user question verbatim to the miner.",
+            "intent": "SMART_CONTRACT_AUDIT_GENERAL",
+            "intent_version": 1,
+            "signal_hash": "0x0192af9b01c82bbffe759bd4b4a055e08f9131f4f11443c529f5f91f823d00f8"
+          },
+          "receipt": {
+            "receipt_hash": "0x38f209cd7984066b38a9a073c36c7558b08b4d342b0bafc03ca2d20ba231d3c9",
+            "rail": "escrow",
+            "payer": "0xdda0fd5da4dc517e0241aa39298154e3dd60de34",
+            "miner": "6121",
+            "intent": "SMART_CONTRACT_AUDIT_GENERAL",
+            "amount_uusdc": "10000",
+            "epoch_id": 53,
+            "settlement": "epoch",
+            "chain": "telegraph",
+            "timestamp": 1795580307
+          }
+        }
+      },
+      "classification": {
+        "signal": "flag",
+        "evidence": "0 high, 1 medium severity findings — top: Solidity 0.5.12 without SafeMath (pragma)",
+        "detail": "Automated review of 0x6B175474E89094C44Da98b954EedeAC495271d0F on Ethereum rates it medium risk: 0 high, 1 medium, 0 low severity finding in the verified source (Dai, via Sourcify). Reentrancy: no external call followed by a state change was found. Access control: every sensitive function has an owner, role or sender check. Integer overflow: Solidity 0.5.12 without SafeMath. Main findings: Solidity 0.5.12 without SafeMath (pragma). This is an automated pattern check, not a full manual audit."
+      }
+    },
+    {
+      "intent": "ONCHAIN_METRIC_VERIFY_GENERAL",
+      "label": "On-chain metrics",
+      "miner": "9002",
+      "receipt": {
+        "intent": "ONCHAIN_METRIC_VERIFY_GENERAL",
+        "route": "ask-miner:9002",
+        "ok": true,
+        "status": 200,
+        "exitCode": 0,
+        "startedAt": "2026-11-25T04:18:20.112Z",
+        "finishedAt": "2026-11-25T04:18:40.590Z",
+        "latencyMs": 20478,
+        "jobId": null,
+        "minerId": "9002",
+        "minerName": "TxLens",
+        "fulfillment": null,
+        "fieldStatus": {
+          "balance_gwei": "ok",
+          "address": "ok",
+          "block": "ok",
+          "chain": "ok",
+          "tx_count": "missing"
+        },
+        "costUsd": 0.01,
+        "receipt": {
+          "receipt_hash": "0x8ee5d297b141e3b63038127a322cf530d5bbd76b2e5cb2f2ec5dd2bf3c10bd50",
+          "rail": "escrow",
+          "payer": "0xdda0fd5da4dc517e0241aa39298154e3dd60de34",
+          "miner": "6121",
+          "intent": "ONCHAIN_METRIC_VERIFY_GENERAL",
+          "amount_uusdc": "10000",
+          "epoch_id": 53,
+          "settlement": "epoch",
+          "chain": "telegraph",
+          "timestamp": 1795580321
+        },
+        "answerText": "{\"balance_gwei\":5799564122593029000,\"address\":\"0xd8dA6BF26964aF9D7eEd9e03E53415D37aA96045\",\"block\":\"26489693\",\"chain\":\"eth\",\"tx_count\":null}",
+        "errorText": "",
+        "rawBody": {
+          "result": {
+            "miner_id": "9002",
+            "miner_name": "TxLens",
+            "endpoint": "/onchain-metric-verify",
+            "result": {
+              "balance_gwei": 5799564122593029000,
+              "address": "0xd8dA6BF26964aF9D7eEd9e03E53415D37aA96045",
+              "block": "26489693",
+              "chain": "eth",
+              "tx_count": null
+            },
+            "result_shape": "intent",
+            "format_version": 4,
+            "field_status": {
+              "balance_gwei": "ok",
+              "address": "ok",
+              "block": "ok",
+              "chain": "ok",
+              "tx_count": "missing"
+            },
+            "input": {
+              "address": "0xd8dA6BF26964aF9D7eEd9e03E53415D37aA96045",
+              "block": 26489693,
+              "chain": "ethereum",
+              "metric": "balance"
+            },
+            "input_schema_version": 4,
+            "cost_usd": 0.01,
+            "duration_ms": 812,
+            "timestamp": "2026-11-25T04:18:27.088968569Z",
+            "reasoning": "Intent: miner txlens given by the caller\nMiner: The user is asking for an on-chain metric (balance) for a specific address on a specific chain at a specific block. The TxLens miner's /onchain-metric-verify endpoint is designed for this purpose, serving the ONCHAIN_METRIC_VERIFY_GENERAL intent. The 'query' parameter is used to pass the user's request verbatim, including the address, chain, and block number.",
+            "intent": "ONCHAIN_METRIC_VERIFY_GENERAL",
+            "intent_version": 2,
+            "signal_hash": "0x118a8708fa7dc9ff7b57ae083095908aad18c44d0cfefa4210adf35b74d7f769"
+          },
+          "receipt": {
+            "receipt_hash": "0x8ee5d297b141e3b63038127a322cf530d5bbd76b2e5cb2f2ec5dd2bf3c10bd50",
+            "rail": "escrow",
+            "payer": "0xdda0fd5da4dc517e0241aa39298154e3dd60de34",
+            "miner": "6121",
+            "intent": "ONCHAIN_METRIC_VERIFY_GENERAL",
+            "amount_uusdc": "10000",
+            "epoch_id": 53,
+            "settlement": "epoch",
+            "chain": "telegraph",
+            "timestamp": 1795580321
+          }
+        }
+      },
+      "classification": {
+        "signal": "flag",
+        "evidence": "Balance 5799564122.5930 ETH, nonce n/a at block 26489693 (eth) — implausible: exceeds total ETH supply (~120M). Likely a unit error (wei reported as Gwei); verify independently.",
+        "detail": "Balance 5799564122.5930 ETH, nonce n/a at block 26489693 (eth). Raw balance_gwei: 5799564122593029000. Independent cross-check (Blockscout): treasury holds 5.7996 ETH."
+      }
+    },
+    {
+      "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+      "label": "Sanctions screening",
+      "miner": "9002",
+      "receipt": {
+        "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+        "route": "ask-miner:9002",
+        "ok": true,
+        "status": 200,
+        "exitCode": 0,
+        "startedAt": "2026-11-25T04:18:20.114Z",
+        "finishedAt": "2026-11-25T04:18:40.560Z",
+        "latencyMs": 20446,
+        "jobId": null,
+        "minerId": "9002",
+        "minerName": "TxLens",
+        "fulfillment": null,
+        "fieldStatus": {
+          "name": "ok",
+          "matched": "ok",
+          "matches": "missing",
+          "lists": "missing",
+          "match_score": "missing"
+        },
+        "costUsd": 0.01,
+        "receipt": {
+          "receipt_hash": "0xaa4b383d811636e3efe0cbd5628d1219e153e82902a84c7dc9a284c93cde2e01",
+          "rail": "escrow",
+          "payer": "0xdda0fd5da4dc517e0241aa39298154e3dd60de34",
+          "miner": "6121",
+          "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+          "amount_uusdc": "10000",
+          "epoch_id": 53,
+          "settlement": "epoch",
+          "chain": "telegraph",
+          "timestamp": 1795580321
+        },
+        "answerText": "{\"name\":\"0xd8dA6BF26964aF9D7eEd9e03E53415D37aA96045\",\"matched\":false,\"matches\":null,\"lists\":null,\"match_score\":null}",
+        "errorText": "",
+        "rawBody": {
+          "result": {
+            "miner_id": "9002",
+            "miner_name": "TxLens",
+            "endpoint": "/sanctions-screening",
+            "result": {
+              "name": "0xd8dA6BF26964aF9D7eEd9e03E53415D37aA96045",
+              "matched": false,
+              "matches": null,
+              "lists": null,
+              "match_score": null
+            },
+            "result_shape": "intent",
+            "format_version": 3,
+            "field_status": {
+              "name": "ok",
+              "matched": "ok",
+              "matches": "missing",
+              "lists": "missing",
+              "match_score": "missing"
+            },
+            "input": {
+              "name": "0xd8dA6BF26964aF9D7eEd9e03E53415D37aA96045"
+            },
+            "input_schema_version": 3,
+            "cost_usd": 0.01,
+            "duration_ms": 885,
+            "timestamp": "2026-11-25T04:18:26.875820758Z",
+            "reasoning": "Intent: miner txlens given by the caller\nMiner: The user is asking to screen a name against sanctions lists, which matches the SANCTIONS_SCREENING_MATCH_GENERAL intent. The TxLens miner has an endpoint /sanctions-screening that serves this intent. The endpoint requires a 'query' parameter, which is populated with the provided name '0xd8dA6BF26964aF9D7eEd9e03E53415D37aA96045'.",
+            "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+            "intent_version": 1,
+            "signal_hash": "0x3350edd529d6b725d8c8f7da69b4067ce0331c2425b0b2535d4a5ba5a7817155"
+          },
+          "receipt": {
+            "receipt_hash": "0xaa4b383d811636e3efe0cbd5628d1219e153e82902a84c7dc9a284c93cde2e01",
+            "rail": "escrow",
+            "payer": "0xdda0fd5da4dc517e0241aa39298154e3dd60de34",
+            "miner": "6121",
+            "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+            "amount_uusdc": "10000",
+            "epoch_id": 53,
+            "settlement": "epoch",
+            "chain": "telegraph",
+            "timestamp": 1795580321
+          }
+        }
+      },
+      "classification": {
+        "signal": "pass",
+        "evidence": "No sanctions match (score not reported); lists checked not reported.",
+        "detail": "No match. Best fuzzy score not reported."
+      }
+    },
+    {
+      "intent": "SOCIAL_BOT_DETECTION_GENERAL",
+      "label": "Social bot detection",
+      "miner": "7457",
+      "receipt": {
+        "intent": "SOCIAL_BOT_DETECTION_GENERAL",
+        "route": "ask-miner:7457",
+        "ok": true,
+        "status": 200,
+        "exitCode": 0,
+        "startedAt": "2026-11-25T04:18:20.116Z",
+        "finishedAt": "2026-11-25T04:18:33.804Z",
+        "latencyMs": 13688,
+        "jobId": null,
+        "minerId": "7457",
+        "minerName": "TradeWire Social Bot Detection",
+        "fulfillment": null,
+        "fieldStatus": {
+          "account": "ok",
+          "verdict": "ok",
+          "bot_score": "missing",
+          "signals": "missing"
+        },
+        "costUsd": 0.01,
+        "receipt": {
+          "receipt_hash": "0x8ff50c5f88f5c167e824879990307ef89d5eba9ab457d2959350725217958945",
+          "rail": "escrow",
+          "payer": "0xdda0fd5da4dc517e0241aa39298154e3dd60de34",
+          "miner": "4494",
+          "intent": "SOCIAL_BOT_DETECTION_GENERAL",
+          "amount_uusdc": "10000",
+          "epoch_id": 53,
+          "settlement": "epoch",
+          "chain": "telegraph",
+          "timestamp": 1795580314
+        },
+        "answerText": "{\"account\":\"@MakerDAO\",\"verdict\":\"inconclusive\",\"bot_score\":null,\"signals\":null}",
+        "errorText": "",
+        "rawBody": {
+          "result": {
+            "miner_id": "7457",
+            "miner_name": "TradeWire Social Bot Detection",
+            "endpoint": "/bot-detect",
+            "result": {
+              "account": "@MakerDAO",
+              "verdict": "inconclusive",
+              "bot_score": null,
+              "signals": null
+            },
+            "result_shape": "intent",
+            "format_version": 3,
+            "field_status": {
+              "account": "ok",
+              "verdict": "ok",
+              "bot_score": "missing",
+              "signals": "missing"
+            },
+            "input": {
+              "account": "@MakerDAO"
+            },
+            "input_schema_version": 3,
+            "cost_usd": 0.01,
+            "duration_ms": 14,
+            "timestamp": "2026-11-25T04:18:25.5095296Z",
+            "reasoning": "Intent: miner tradewire-social-bot-detection given by the caller\nMiner: The user wants to detect social bot activity for the account '@MakerDAO'. The TradeWire Social Bot Detection miner has a GET endpoint at '/bot-detect' that accepts an 'account' query parameter and is described as assessing automation signals. This endpoint directly matches the SOCIAL_BOT_DETECTION_GENERAL intent.",
+            "intent": "SOCIAL_BOT_DETECTION_GENERAL",
+            "intent_version": 1,
+            "signal_hash": "0xb9ba015b1a93c04f575d2f6fe16e3e176713eb9c0a27c87625b0bcac0b44b879"
+          },
+          "receipt": {
+            "receipt_hash": "0x8ff50c5f88f5c167e824879990307ef89d5eba9ab457d2959350725217958945",
+            "rail": "escrow",
+            "payer": "0xdda0fd5da4dc517e0241aa39298154e3dd60de34",
+            "miner": "4494",
+            "intent": "SOCIAL_BOT_DETECTION_GENERAL",
+            "amount_uusdc": "10000",
+            "epoch_id": 53,
+            "settlement": "epoch",
+            "chain": "telegraph",
+            "timestamp": 1795580314
+          }
+        }
+      },
+      "classification": {
+        "signal": "inconclusive",
+        "evidence": "Miner gave no usable verdict (verdict inconclusive, bot_score ?) — needs human read.",
+        "detail": "verdict inconclusive, bot_score null."
+      }
+    },
+    {
+      "intent": "CODE_REVIEW_GENERAL",
+      "label": "Code review",
+      "miner": "9002",
+      "receipt": {
+        "intent": "CODE_REVIEW_GENERAL",
+        "route": "ask-miner:9002",
+        "ok": true,
+        "status": 200,
+        "exitCode": 0,
+        "startedAt": "2026-11-25T04:18:20.119Z",
+        "finishedAt": "2026-11-25T04:18:42.583Z",
+        "latencyMs": 22464,
+        "jobId": null,
+        "minerId": "9002",
+        "minerName": "TxLens",
+        "fulfillment": null,
+        "fieldStatus": {
+          "verdict": "ok",
+          "findings": "missing",
+          "summary": "ok"
+        },
+        "costUsd": 0.01,
+        "receipt": {
+          "receipt_hash": "0x3d49441c37f9f5bb0390bf2c77728344022da2a656410bb1d9e9ff4960cf740a",
+          "rail": "escrow",
+          "payer": "0xdda0fd5da4dc517e0241aa39298154e3dd60de34",
+          "miner": "6121",
+          "intent": "CODE_REVIEW_GENERAL",
+          "amount_uusdc": "10000",
+          "epoch_id": 53,
+          "settlement": "epoch",
+          "chain": "telegraph",
+          "timestamp": 1795580323
+        },
+        "answerText": "{\"verdict\":\"Approve\",\"findings\":null,\"summary\":\"Approve.\\n\\nThe provided snippet is a truncated fragment of the MakerDAO DAI token contract, specifically the beginning of the `add` function. Since the code is incomplete, a full correctness review is impossible, but the visible portion contains no syntax errors or immediate security vulnerabilities. The use of `pragma solidity 0.5.12` is consistent with the historical version of this contract, though modern standards would require explicit return types and overflow checks which are absent in this legacy codebase. The `auth` modifier and `wards` mapping are correctly implemented for role-based access control. No performance issues are evident in the visible storage layout. To complete the review, the remainder of the `add` function and the rest of the contract logic, including `sub`, `mul`, `div`, and the core transfer/approval functions, are required.\"}",
+        "errorText": "",
+        "rawBody": {
+          "result": {
+            "miner_id": "9002",
+            "miner_name": "TxLens",
+            "endpoint": "/code-review",
+            "result": {
+              "verdict": "Approve",
+              "findings": null,
+              "summary": "Approve.\n\nThe provided snippet is a truncated fragment of the MakerDAO DAI token contract, specifically the beginning of the `add` function. Since the code is incomplete, a full correctness review is impossible, but the visible portion contains no syntax errors or immediate security vulnerabilities. The use of `pragma solidity 0.5.12` is consistent with the historical version of this contract, though modern standards would require explicit return types and overflow checks which are absent in this legacy codebase. The `auth` modifier and `wards` mapping are correctly implemented for role-based access control. No performance issues are evident in the visible storage layout. To complete the review, the remainder of the `add` function and the rest of the contract logic, including `sub`, `mul`, `div`, and the core transfer/approval functions, are required."
+            },
+            "result_shape": "intent",
+            "format_version": 3,
+            "field_status": {
+              "verdict": "ok",
+              "findings": "missing",
+              "summary": "ok"
+            },
+            "input": {
+              "code": "// Verified source of DAI (0x6B175474E89094C44Da98b954EedeAC495271d0F), truncated to the 2000-char param limit. Full source: https://eth.blockscout.com/address/0x6B175474E89094C44Da98b954EedeAC495271d0F/contracts\n// Copyright (C) 2017, 2018, 2019 dbrock, rain, mrchico\n\n// This program is free software: you can redistribute it and/or modify\n// it under the terms of the GNU Affero General Public License as published by\n// the Free Software Foundation, either version 3 of the License, or\n// (at your option) any later version.\n//\n// This program is distributed in the hope that it will be useful,\n// but WITHOUT ANY WARRANTY; without even the implied warranty of\n// MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the\n// GNU Affero General Public License for more details.\n//\n// You should have received a copy of the GNU Affero General Public License\n// along with this program.  If not, see <https://www.gnu.org/licenses/>.\n\npragma solidity 0.5.12;\n\nimport \"./lib.sol\";\n\ncontract Dai is LibNote {\n    // --- Auth ---\n    mapping (address => uint) public wards;\n    function rely(address guy) external note auth { wards[guy] = 1; }\n    function deny(address guy) external note auth { wards[guy] = 0; }\n    modifier auth {\n        require(wards[msg.sender] == 1, \"Dai/not-authorized\");\n        _;\n    }\n\n    // --- ERC20 Data ---\n    string  public constant name     = \"Dai Stablecoin\";\n    string  public constant symbol   = \"DAI\";\n    string  public constant version  = \"1\";\n    uint8   public constant decimals = 18;\n    uint256 public totalSupply;\n\n    mapping (address => uint)                      public balanceOf;\n    mapping (address => mapping (address => uint)) public allowance;\n    mapping (address => uint)                      public nonces;\n\n    event Approval(address indexed src, address indexed guy, uint wad);\n    event Transfer(address indexed src, address indexed dst, uint wad);\n\n    // --- Math ---\n    function add(uint x, uint y) internal pure returns (uint z) {"
+            },
+            "input_schema_version": 3,
+            "cost_usd": 0.01,
+            "duration_ms": 852,
+            "timestamp": "2026-11-25T04:18:27.436050553Z",
+            "reasoning": "Intent: miner txlens given by the caller\nMiner: The user provided code for review and the intent is CODE_REVIEW_GENERAL. The TxLens miner has an endpoint `/code-review` that explicitly serves the CODE_REVIEW_GENERAL intent and accepts a `query` parameter which can take the code as input.",
+            "intent": "CODE_REVIEW_GENERAL",
+            "intent_version": 1,
+            "signal_hash": "0x7dc364e4ba08bf2205fb6a23233d207116deccc98729509c9f3b14cb05a8b794"
+          },
+          "receipt": {
+            "receipt_hash": "0x3d49441c37f9f5bb0390bf2c77728344022da2a656410bb1d9e9ff4960cf740a",
+            "rail": "escrow",
+            "payer": "0xdda0fd5da4dc517e0241aa39298154e3dd60de34",
+            "miner": "6121",
+            "intent": "CODE_REVIEW_GENERAL",
+            "amount_uusdc": "10000",
+            "epoch_id": 53,
+            "settlement": "epoch",
+            "chain": "telegraph",
+            "timestamp": 1795580323
+          }
+        }
+      },
+      "classification": {
+        "signal": "pass",
+        "evidence": "Verdict: Approve — Approve.",
+        "detail": "Approve.\n\nThe provided snippet is a truncated fragment of the MakerDAO DAI token contract, specifically the beginning of the `add` function. Since the code is incomplete, a full correctness review is impossible, but the visible portion contains no syntax errors or immediate security vulnerabilities. The use of `pragma solidity 0.5.12` is consistent with the historical version of this contract, tho"
+      }
+    }
+  ]
+}
