@@ -1,0 +1,14 @@
+{
+  "memoId": "listingdesk-2026-11-25-04-11-25-invalid",
+  "verdict": "ERROR",
+  "token": {
+    "chain": "ethereum",
+    "note": "Invalid address format. Must produce a clean ERROR memo locally with $0 spent — no asks fired.",
+    "social": "@circle",
+    "token": "0xNOTANADDRESS",
+    "tokenName": "(invalid)",
+    "treasury": "0xd8dA6BF26964aF9D7eEd9e03E53415D37aA96045"
+  },
+  "error": "invalid address: token 0xNOTANADDRESS",
+  "spentUsdc": 0
+}
