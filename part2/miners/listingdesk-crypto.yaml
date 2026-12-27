@@ -38,3 +38,14 @@ intent_mapping:
 semantics:
   supported_intents:
     - CRYPTO_PRICE_USD
+input_schema:
+  type: object
+  additionalProperties: true
+  properties:
+    symbol: { type: string }
+  required: [symbol]
+output_schema:
+  type: object
+  additionalProperties: true
+  properties:
+    price_usd: { type: number }
