@@ -49,3 +49,14 @@ semantics:
   supported_intents:
     - WEATHER_CHECK_TEMPERATURE
     - WEATHER_FORECAST_GENERAL
+input_schema:
+  type: object
+  additionalProperties: true
+  properties:
+    location: { type: string }
+  required: [location]
+output_schema:
+  type: object
+  additionalProperties: true
+  properties:
+    temperature_c: { type: number }
