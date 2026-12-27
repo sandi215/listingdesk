@@ -1,0 +1,96 @@
+version: "1"
+kind: miner
+slug: listingdesk-fx
+protocol: generic
+name: ListingDesk FX (ECB via Frankfurter)
+description: >-
+  Daily mid-market foreign-exchange rates from the European Central Bank
+  reference series, served through the keyless Frankfurter API. Answers
+  USD/EUR, USD/CAD and USD/SEK spot rates and currency conversions with the
+  ECB reference date in every response.
+base_url: https://api.frankfurter.dev
+docs:
+  documentation: https://frankfurter.dev
+endpoints:
+  - path: /rate
+    external_path: /v1/latest
+    method: GET
+    description: >-
+      Latest ECB reference exchange rate. Set base=USD and symbols to the
+      quote currency code (EUR, CAD or SEK) to get how many units of that
+      currency one US dollar buys. The response carries amount, base, date
+      and a rates object keyed by currency code.
+    intents: [FX_NOW_EUR, FX_NOW_CAD, FX_NOW_SEK]
+    params:
+      query:
+        required:
+          - name: base
+            type: string
+            intents: ["*"]
+            description: "Base currency ISO 4217 code. Always USD for these intents."
+          - name: symbols
+            type: string
+            intents: ["*"]
+            description: "Quote currency ISO 4217 code: EUR, CAD or SEK."
+  - path: /convert
+    external_path: /v1/latest
+    method: GET
+    description: >-
+      Convert an amount between currencies at the latest ECB reference
+      rate. Set amount, base (source currency) and symbols (target
+      currency); the converted value is in the rates object under the
+      target currency code, with the ECB reference date.
+    intents: [CURRENCY_EXCHANGE_CONVERT]
+    params:
+      query:
+        required:
+          - name: amount
+            type: number
+            intents: ["*"]
+            description: "Amount to convert, in the source currency."
+          - name: base
+            type: string
+            intents: ["*"]
+            description: "Source currency ISO 4217 code, for example USD."
+          - name: symbols
+            type: string
+            intents: ["*"]
+            description: "Target currency ISO 4217 code, for example EUR."
+intent_mapping:
+  FX_NOW_EUR:
+    endpoint: /rate
+    input:
+      base: { from: const, value: USD }
+      symbols: { from: const, value: EUR }
+    output:
+      rate: { path: "rates.EUR", unit: "EUR per USD" }
+  FX_NOW_CAD:
+    endpoint: /rate
+    input:
+      base: { from: const, value: USD }
+      symbols: { from: const, value: CAD }
+    output:
+      rate: { path: "rates.CAD", unit: "CAD per USD" }
+  FX_NOW_SEK:
+    endpoint: /rate
+    input:
+      base: { from: const, value: USD }
+      symbols: { from: const, value: SEK }
+    output:
+      rate: { path: "rates.SEK", unit: "SEK per USD" }
+  CURRENCY_EXCHANGE_CONVERT:
+    endpoint: /convert
+    vars:
+      to_currency: Target currency ISO 4217 code.
+    input:
+      amount: { from: amount }
+      base: { from: from_currency, how: "ISO 4217 code, upper case." }
+      symbols: { from: to_currency, how: "ISO 4217 code, upper case." }
+    output:
+      converted_amount: { path: "rates.{to_currency}" }
+semantics:
+  supported_intents:
+    - FX_NOW_EUR
+    - FX_NOW_CAD
+    - FX_NOW_SEK
+    - CURRENCY_EXCHANGE_CONVERT
