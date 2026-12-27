@@ -1,0 +1,40 @@
+version: "1"
+kind: miner
+slug: listingdesk-crypto
+protocol: generic
+name: ListingDesk Crypto Spot (Coinbase)
+description: >-
+  Live spot prices in US dollars for major crypto assets (BTC, ETH, SOL,
+  BNB, XRP and other Coinbase-listed symbols) from the keyless Coinbase
+  public spot-price API. One symbol per call, price returned as a decimal
+  string with base and currency echoed.
+base_url: https://api.coinbase.com
+docs:
+  documentation: https://docs.cdp.coinbase.com/coinbase-app/docs/api-prices
+endpoints:
+  - path: /spot
+    external_path: /v2/prices/{symbol}-USD/spot
+    method: GET
+    description: >-
+      Current spot price of one crypto asset in US dollars. Put the asset
+      symbol in the path, for example BTC gives /v2/prices/BTC-USD/spot.
+      The JSON response is data.amount (price in USD as a decimal string),
+      data.base (the symbol) and data.currency (USD).
+    intents: [CRYPTO_PRICE_USD]
+    params:
+      path:
+        required:
+          - name: symbol
+            type: string
+            intents: ["*"]
+            description: "Asset symbol in upper case, for example BTC, ETH, SOL, BNB or XRP."
+intent_mapping:
+  CRYPTO_PRICE_USD:
+    endpoint: /spot
+    input:
+      symbol: { from: symbol, how: "Asset symbol, upper case, for example BTC." }
+    output:
+      price_usd: { path: "data.amount", unit: "US dollars" }
+semantics:
+  supported_intents:
+    - CRYPTO_PRICE_USD
