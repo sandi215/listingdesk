@@ -1,0 +1,124 @@
+{
+  "CODE_REVIEW_GENERAL": {
+    "http": 200,
+    "body_sha256": "5c85d2467fc1be497f1848ab87d6acf47301ec86a99b681578b456b7a2538730",
+    "nonce": "37b0839fa61b3a02be496fad7c32a910",
+    "response": {
+      "intent_id": "CODE_REVIEW_GENERAL",
+      "submitter": "0x83291a838d361a2cb73869eb26ed9fa140f0256d",
+      "signed": true,
+      "received": 60,
+      "accepted": 60,
+      "duplicate": 0,
+      "rejected": 0,
+      "curated": 60,
+      "state_counts": {
+        "admitted": 5,
+        "eligible": 2054,
+        "quarantine": 296,
+        "rejected": 60
+      },
+      "material_check": {
+        "checked": 19,
+        "complete": 5,
+        "needs_review": 7,
+        "rejected": 7,
+        "pending": 41,
+        "held": [
+          {
+            "row": 3,
+            "reasons": "The question is about reviewing source code for design/maintainability/architectural fit, producing an opinion.: The question asks whether a token comparison is safe to ship, which is a security judgment (timing-safe comparison of secrets), not a general design, maintainability or architecture review. It belongs to SECURITY_REVIEW_GENERAL.; The answer kind is an opinion on design, maintainability, readability or architectural fit.: The question asks for a safety verdict on a secret comparison, which is a security judgment rather than a maintainability or architectural opinion.",
+            "rejected": true
+          },
+          {
+            "row": 2,
+            "reasons": "Answer kind: a review opinion on the code: The question asks why a bug happens, which is a diagnosis. The intent's output is an opinion on design or maintainability; a bug explanation may partly overlap but is a different kind of answer."
+          },
+          {
+            "row": 5,
+            "reasons": "The question is about the intent's subject: reviewing supplied source code for design, maintainability, readability or architectural fit.: The question asks whether a SQL query is safe, which is a security assessment (SQL injection safety) rather than a design, maintainability, readability or architectural review. It belongs to a security review intent.; The question asks for an opinion on design, maintainability or readability, as the intent defines.: It asks for a safety verdict on the query, not a review of maintainability or architectural fit.",
+            "rejected": true
+          },
+          {
+            "row": 7,
+            "reasons": "The kind of answer requested matches the intent's output: an opinion on design, maintainability or readability.: The requested output is a vulnerability judgment, not a maintainability/architecture opinion."
+          },
+          {
+            "row": 8,
+            "reasons": "Answer kind matches intent output (an opinion on design/maintainability/architecture): The question asks why the code double-processes, expecting a causal explanation (check-then-act race), not an assessment of design or maintainability."
+          },
+          {
+            "row": 10,
+            "reasons": "The question asks for the kind of answer the intent defines: an opinion review of design, maintainability, readability or architectural fit: The intent returns an opinion review on design and maintainability; the question asks specifically whether a file handle leaks, which is a narrow correctness finding."
+          },
+          {
+            "row": 9,
+            "reasons": "The question is about the capability the intent describes: reviewing supplied code for design, maintainability, readability or architectural fit.: The request is to identify a memory bug (unchecked strcpy into a 64-byte buffer from network input). That is a defect/security finding, closer to SECURITY_REVIEW_GENERAL than to a general code review opinion on maintainability or architecture.; The question asks for the kind of answer the intent defines: an opinion-based review of design, maintainability, readability or architectural fit.: The expected output is a bug localisation (buffer overflow v",
+            "rejected": true
+          },
+          {
+            "row": 11,
+            "reasons": "The answer returned should be an opinion-style review of the code.: The question asks why a specific runtime behaviour happens, which is a causal explanation of a bug, not the review opinion the intent defines."
+          },
+          {
+            "row": 12,
+            "reasons": "The answer should be an opinion on design, maintainability, readability or architectural fit of the supplied code.: The question asks specifically whether a cache stampede will occur and how serious the risk is under high traffic, which is a focused concurrency-risk assessment rather than a general code review verdict."
+          },
+          {
+            "row": 14,
+            "reasons": "The question is about reviewing source code for design, maintainability, readability or architectural fit (an opinion).: The question asks for a verdict on a specific auth check's correctness (a string comparison with == that may be buggy), which is closer to a security/correctness review than a general design/maintainability review. It is a code review question, but the requested judgement is a security-focused defect assessment, which belongs to SECURITY_REVIEW_GENERAL.; The question asks for an opinion on design, maintainability or readability, not a mechanical or security verdict.: The que",
+            "rejected": true
+          },
+          {
+            "row": 16,
+            "reasons": "The question asks for an opinion-style review of design, maintainability or readability, not a mechanical build/test verdict or a security scan.: It asks for a review, but the snippet's core issue is a security property (predictable reset tokens). That leans toward a security review, though a general review may still discuss design quality."
+          },
+          {
+            "row": 17,
+            "reasons": "The question tests the capability the intent describes: reviewing supplied code for design, maintainability, readability or architectural fit.: The question asks for the likely cause of a runtime 500 error and a fix, which is a bug diagnosis, not an opinion on code quality or architecture.; The question asks for the kind of answer the intent defines: an opinion on design, maintainability, readability or architectural fit of the supplied code.: The answer sought is a cause and fix for a crash, a different kind of answer from a review opinion.",
+            "rejected": true
+          },
+          {
+            "row": 18,
+            "reasons": "The question is about reviewing source code for design, maintainability, readability or architectural fit, producing an opinion.: The question asks for a memory-leak review of a Kotlin snippet. A memory leak in an Android activity is a correctness/runtime defect analysis, which is closest to a security-or-defect review rather than a design/maintainability/architecture opinion. It is related (code review) but the specific subject is leak detection, which is a different kind of review.; The question asks for the kind of answer the intent defines: an opinion review of design, maintainability, rea",
+            "rejected": true
+          },
+          {
+            "row": 19,
+            "reasons": "The question is about why a query got slow, not about reviewing code for design, maintainability, readability or architectural fit: The intent covers opinion-based code review of design and maintainability; this asks for a performance root-cause analysis of a SQL query, which is a different subject.; The question asks for a performance explanation rather than a review opinion on design, maintainability or architectural fit: The kind of answer requested is a performance diagnosis, not a review of design or maintainability.",
+            "rejected": true
+          }
+        ]
+      }
+    },
+    "at": "2026-12-27T01:05:41.758Z"
+  },
+  "SMART_CONTRACT_AUDIT_GENERAL": {
+    "http": 200,
+    "body_sha256": "29c5f01b1f671b4b3939688093a140a0b2175684f65264b0a176155d714addac",
+    "nonce": "0a361ff41e01b91f640ea6094c1ad96b",
+    "response": {
+      "intent_id": "SMART_CONTRACT_AUDIT_GENERAL",
+      "submitter": "0x83291a838d361a2cb73869eb26ed9fa140f0256d",
+      "signed": true,
+      "received": 40,
+      "accepted": 40,
+      "duplicate": 0,
+      "rejected": 0,
+      "curated": 40,
+      "state_counts": {
+        "eligible": 1874,
+        "quarantine": 836,
+        "rejected": 46
+      },
+      "material_check": {
+        "checked": 0,
+        "complete": 0,
+        "needs_review": 0,
+        "rejected": 0,
+        "pending": 40
+      }
+    },
+    "at": "2026-12-27T01:05:44.638Z"
+  }
+}
