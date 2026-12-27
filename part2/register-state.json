@@ -1,0 +1,62 @@
+{
+  "txs": {
+    "mint": {
+      "hash": "0x82e1cc2c4efdd6540c5cc8f1c803b3cb370449bec26a9e394419586b5da60c8b",
+      "block": "12419948",
+      "gasUsed": "140274"
+    },
+    "approve": {
+      "hash": "0xe55b4d132011af3cac438e98a17571274066110447edb0a77eeb9cbd28f1d813",
+      "block": "12419949",
+      "gasUsed": "127790"
+    },
+    "register-listingdesk-fx": {
+      "hash": "0xd5a21dbdb826605ed3919904d598842bb2ad8f1ea8f1fe8eb1d6bee87f611226",
+      "block": "12419950",
+      "gasUsed": "2263292"
+    },
+    "register-listingdesk-weather": {
+      "hash": "0xa5b8715f56cbf9a361e652995b9369708fb14ea8698a3f49566c6609c63ee9cb",
+      "block": "12419953",
+      "gasUsed": "1745647"
+    },
+    "register-listingdesk-crypto": {
+      "hash": "0xfe001d572e5586d055e886b8c9ea485f0f731635c5355e1b009eb8cb5244d62f",
+      "block": "12419955",
+      "gasUsed": "1504750"
+    }
+  },
+  "miners": {
+    "listingdesk-fx": {
+      "registrationId": "7320",
+      "tx": "0xd5a21dbdb826605ed3919904d598842bb2ad8f1ea8f1fe8eb1d6bee87f611226",
+      "yamlUrl": "https://raw.githubusercontent.com/sandi215/listingdesk/main/part2/miners/listingdesk-fx.yaml",
+      "yamlHash": "0xe4587126b64ee4214647571ca95bc565e27ee8d326f77f3efe6e84b47a3b344f",
+      "intents": [
+        "FX_NOW_EUR",
+        "FX_NOW_CAD",
+        "FX_NOW_SEK",
+        "CURRENCY_EXCHANGE_CONVERT"
+      ]
+    },
+    "listingdesk-weather": {
+      "registrationId": "7321",
+      "tx": "0xa5b8715f56cbf9a361e652995b9369708fb14ea8698a3f49566c6609c63ee9cb",
+      "yamlUrl": "https://raw.githubusercontent.com/sandi215/listingdesk/main/part2/miners/listingdesk-weather.yaml",
+      "yamlHash": "0xba688d22ae99b6a5b011d9489a8a8c22dc88282707083c2ace1221141711d280",
+      "intents": [
+        "WEATHER_CHECK_TEMPERATURE",
+        "WEATHER_FORECAST_GENERAL"
+      ]
+    },
+    "listingdesk-crypto": {
+      "registrationId": "7322",
+      "tx": "0xfe001d572e5586d055e886b8c9ea485f0f731635c5355e1b009eb8cb5244d62f",
+      "yamlUrl": "https://raw.githubusercontent.com/sandi215/listingdesk/main/part2/miners/listingdesk-crypto.yaml",
+      "yamlHash": "0xe2706721d4d3a492a3310e65877b37000139e86102d83b0cc62b1fd997ef1180",
+      "intents": [
+        "CRYPTO_PRICE_USD"
+      ]
+    }
+  }
+}
