@@ -94,3 +94,16 @@ semantics:
     - FX_NOW_CAD
     - FX_NOW_SEK
     - CURRENCY_EXCHANGE_CONVERT
+input_schema:
+  type: object
+  additionalProperties: true
+  properties:
+    amount: { type: number }
+    from_currency: { type: string }
+    to_currency: { type: string }
+output_schema:
+  type: object
+  additionalProperties: true
+  properties:
+    rate: { type: number }
+    converted_amount: { type: number }
